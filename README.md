@@ -1,0 +1,1 @@
+Code for my STP494 - Applied Machine Learning Course.  Used CatBoost, XGBoost, and Neural Networks to predict dementia diagnosis on a Kaggle data set.  These models were then compared with ROC-AUC, classification reports, learning curves, and cross validation.  Lastly, I made a SHAP summary to interpret the results from the top performing CatBoost model.
